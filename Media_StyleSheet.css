@@ -45,7 +45,9 @@ nav a {
     font-size: 20px;
     text-decoration: none;
 }
-
+video {
+ padding: auto;
+}
  footer {
     background:black;
     

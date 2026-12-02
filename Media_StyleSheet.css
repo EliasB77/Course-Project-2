@@ -45,8 +45,7 @@ nav a {
     font-size: 20px;
     text-decoration: none;
 }
-video {
- padding: auto;
+video source {
  display: grid;
 }
  footer {
@@ -83,5 +82,5 @@ section {
  }
 
 @media only screen and ( max-width: 413px) {
-  padding: auto
+  padding: auto;
 }

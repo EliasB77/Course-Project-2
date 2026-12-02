@@ -46,9 +46,15 @@ nav a {
     text-decoration: none;
 }
 
+* {
+ box-sizing: border-box;
+}
+
 .flexContainer {
  display: flex;
+ flex-direction: row;
 }
+
  footer {
     background:black;
     opacity: 0.9;

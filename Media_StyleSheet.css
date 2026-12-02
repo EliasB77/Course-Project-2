@@ -46,6 +46,9 @@ nav a {
     text-decoration: none;
 }
 
+.flexContainer {
+ display: flex;
+}
  footer {
     background:black;
     opacity: 0.9;
@@ -79,6 +82,12 @@ section {
     padding: auto;
  }
 
+@media (max-width: 600px) {
+ .flexContainer {
+  flex-direction: column;
+ }
+ 
+}
 
 @media only screen and ( max-width: 413px) {
   padding: auto;

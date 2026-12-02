@@ -45,8 +45,8 @@ nav a {
     font-size: 20px;
     text-decoration: none;
 }
-video source {
- display: grid;
+video {
+ witdh: auto;
 }
  footer {
     background:black;

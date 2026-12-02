@@ -47,6 +47,7 @@ nav a {
 }
 video {
  padding: auto;
+ display: grid;
 }
  footer {
     background:black;

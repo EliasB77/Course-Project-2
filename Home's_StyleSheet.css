@@ -1,0 +1,92 @@
+ body { 
+    background-image: url('Background\ \(From\ Sonic\ Adventure\ 2\).jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+
+  }
+  
+ header {
+     background:black;
+     padding: 10px ;
+     color:white;
+     opacity: 0.9;
+ }
+
+ header h1 {
+  padding: auto 5px;
+  font-size: 45px;
+  opacity: 1;
+ }
+
+.website {
+    min-height: 100dvh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    grid-template-columns: minmax(0, 1fr);
+}
+
+a:hover {
+    color: orange;
+}
+ 
+ 
+
+nav {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+nav a {
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    font-size: 20px;
+    text-decoration: none;
+
+}
+
+ footer {
+    background:black;
+    
+ }
+ 
+ footer p {
+     color:white;
+     font-size: 28px;
+ }
+ 
+
+
+section {
+    color: white;
+    padding: 110px 10px;
+}
+
+ 
+ h2 {
+     animation-name: Fade-In;
+     animation-iteration-count: 1;
+     animation-duration: 2s;
+     animation-timing-function: ease;
+     font-size: 40px;
+ }
+
+
+ 
+ @keyframes Fade-In {
+     0% { opacity: 0;}
+     100% { opacity: 1;}
+ 
+ }
+
+ @media only screen and ( min-width: 769px) {
+    padding: auto;
+ }
+
+@media only screen and ( max-width: 413px) {
+  padding: auto
+}
